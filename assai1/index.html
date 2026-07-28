@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="codemirror-5.65.21/lib/codemirror.css">
+    <link rel="stylesheet" href="codemirror-5.65.21/theme/shadowfox.css">
+</head>
+
+<body>
+    <!-- <p class="erreur">
+        erreur vous dever ecrire au moins un code dans le navigateur
+    </p> -->
+    <header>
+        <ul class="menubar">
+            <li><a href="#" class="accueil">Accueil</a></li>
+            <li><a href="#" class="projet">Projet</a></li>
+            <li><a href="#" class="ajouter">Ajouter</a></li>
+        </ul>
+        <div class="menu"></div>
+        <!-- <div >&#9776</div> -->
+    </header>
+    <section class="pageAccueil">
+        <h1>BIENVUNUE SUR DORVCODE</h1>
+        <button class="sauvegarde">Sauvegarde</button>
+        <div class="enregistre">
+            <form class="formulaire">
+                <div class="sorti">&#10006</div><br>
+                <label for="nomprojet ">Nom Du Projet</label><br>
+                <input type="text" id="nomprojet" class="comm" required><br>
+                <label for="nom">Nom</label><br>
+                <input type="text" id="nom" class="comm" required><br>
+                <center><button type="submit" class="envoie">Enregistrer</button></center>
+            </form>
+        </div>
+        <div class="pageProjet">
+            <div class="sorti2">&#10006</div>
+            <h1 class="h1">Projets Sauvegarde</h1>
+            <ol class="ordonner">
+                <!-- <li class="lecture">
+                    <p>date</p>
+                    <h3>nom du projet:</h3>
+                    <p><b>nom de la personne:</b></p>
+                    <button class="ouvrirCode">Ouvrir le code</button>
+                    <button class="supprimerCode">Supprimer</button>
+                </li> -->
+            </ol>
+
+        </div>
+        <iframe class="frame" frameborder="1"></iframe>
+        <div class="section">
+            <div class="text">
+                <label for="html">HTML</label><br>
+                <textarea name="un" id="html"></textarea>
+            </div>
+            <div class="text">
+                <label for="css">CSS</label><br>
+                <textarea name="deux" id="css"></textarea>
+            </div>
+            <div class="text">
+                <label for="js">Java Script</label><br>
+                <textarea name="trois" id="js"></textarea>
+            </div>
+        </div>
+
+    </section>
+    <section class="pageAjout">
+
+    </section>
+</body>
+<script src="codemirror-5.65.21/lib/codemirror.js"></script>
+<script src="codemirror-5.65.21/mode/xml/xml.js"></script>
+<script src="codemirror-5.65.21/mode/htmlmixed/htmlmixed.js"></script>
+<script src="codemirror-5.65.21/addon/edit/closebrackets.js"></script>
+<script src="codemirror-5.65.21/addon/edit/matchbrackets.js"></script>
+<script src="codemirror-5.65.21/addon/edit/matchtags.js"></script>
+<script src="codemirror-5.65.21/addon/edit/closetag.js"></script>
+<script src="codemirror-5.65.21/mode/css/css.js"></script>
+<script src="codemirror-5.65.21/addon/comment/comment.js"></script>
+<script src="codemirror-5.65.21/mode/javascript/javascript.js"></script>
+<script src="./script.js"></script>
+
+</html>
